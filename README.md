@@ -14,7 +14,7 @@
 
   <!-- Social & Direct Badges -->
   <p>
-    <a href="https://www.linkedin.com/in/mahfujur-rahman-632590202/">
+    <a href="https://www.linkedin.com/in/mahfuj80/">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:mahfujurrahman06627@gmail.com">
@@ -145,7 +145,7 @@ My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (
 ### 🌐 Connect & Collaborate
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mahfujur-rahman-632590202/"><img src="./assets/images/Social/linkedin.svg" alt="LinkedIn" height="42" width="42"/></a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mahfuj80/"><img src="./assets/images/Social/linkedin.svg" alt="LinkedIn" height="42" width="42"/></a> &nbsp;&nbsp;
   <a href="https://twitter.com/Mahfujur06627"><img src="./assets/images/Social/twitter.svg" alt="Twitter" height="42" width="42"/></a> &nbsp;&nbsp;
   <a href="https://dev.to/mahfujurrahman"><img src="./assets/images/Social/devTo.svg" alt="Dev.to" height="42" width="42"/></a> &nbsp;&nbsp;
   <a href="https://medium.com/@mahfujurrahman06627"><img src="./assets/images/Social/medium.svg" alt="Medium" height="42" width="42"/></a> &nbsp;&nbsp;
