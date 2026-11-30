@@ -1,6 +1,6 @@
 <!-- Banner -->
 <div align="center">
-  <img src="./assets/images/banner.png" alt="Md. Mahfujur Rahman - Full-Stack & Systems Architect" width="100%" style="border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.5);"/>
+  <img src="./assets/images/banner-linkedin.png" alt="Mahfujur Rahman - Senior Full Stack Developer & Software Architect" width="100%" style="border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.5);"/>
 </div>
 
 <br>
@@ -9,13 +9,16 @@
 
   <!-- Typewriter / Subtitle Tagline -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&multiline=false&width=750&height=50&lines=Full-Stack+%26+Systems+Architect+%7C+NestJS+%E2%80%A2+Next.js;Cross-Platform+Engineer+%7C+Web+%E2%80%A2+Desktop+(Tauri)+%E2%80%A2+Mobile;High-Availability+Infra+%7C+Linux+%E2%80%A2+Load+Balancing+%E2%80%A2+Docker;AI-Augmented+Automation+%26+Scalable+SaaS+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&multiline=false&width=750&height=50&lines=Senior+Full+Stack+Developer+%26+Software+Architect;Cross-Platform+Engineer+%7C+Web+%E2%80%A2+Desktop+(Tauri)+%E2%80%A2+Mobile;Cloud+%26+DevOps+%7C+AWS+%E2%80%A2+Docker+%E2%80%A2+CI%2FCD;AI-Augmented+Automation+%26+Scalable+SaaS+Systems" alt="Typing SVG" />
   </a>
 
   <!-- Social & Direct Badges -->
   <p>
     <a href="https://www.linkedin.com/in/mahfuj80/">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://mahfujurrahman.web.app/">
+      <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
     </a>
     <a href="mailto:mahfujurrahman06627@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -37,28 +40,33 @@
 
 ### 👨‍💻 Architecture & Systems Profile
 
-I'm a **Full-Stack Software Engineer & Systems Architect** based in Dhaka. I build high-availability web platforms, cross-platform apps and the cloud infrastructure they run on, and I own each project from the first requirement to production.
+I'm a **Senior Full Stack Developer & Software Architect** based in Dhaka, currently at **LINKWARE**. I build scalable web platforms, cross-platform apps and the cloud infrastructure they run on, and I own each project from the first requirement to production.
 
-My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (**React Native / Flutter**), load-balanced **Linux** servers, and custom **WordPress plugins** and Gutenberg blocks, from problem analysis to zero-downtime deployment.
+My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (**React Native / Flutter**), **Linux** servers, and custom **WordPress plugins** and Gutenberg blocks, from problem analysis to production deployment.
 
-- 🔭 **Focus:** Distributed microservices, enterprise backends (**NestJS**, **Node.js**, **Django**), modern client platforms (**Next.js**, **Tauri**, **React Native**), and high-availability Linux infrastructure.
-- ⚙️ **Infrastructure & Scalability:** Traffic management, reverse proxies & **load balancing (Nginx)**, container orchestration (**Docker**, **Kubernetes**), and cloud provisioning (**AWS**, **DigitalOcean**).
+- 🔭 **Focus:** Distributed microservices, enterprise backends (**NestJS**, **Node.js**, **Django**), modern client platforms (**Next.js**, **Tauri**, **React Native**), and cloud infrastructure on AWS and Linux servers.
+- ⚙️ **Infrastructure & DevOps:** reverse proxies (**Nginx**, **Caddy**), containers (**Docker**), CI/CD with **GitHub Actions** and **GitHub Container Registry**, cloud on **AWS** (EC2, RDS, VPC, SES) and **DigitalOcean**, Linux VPS servers and security management.
 - 💡 **How I build:** automated, maintainable, cost-efficient systems, with code structured so the next team can extend it.
 - 💳 **Payments & Billing:** production billing with **Stripe**, **NOWPayments**, **Plisio** and **SSLCommerz**, including crypto payments (BTC, ETH, USDT, SOL).
 - 🤖 **AI & Automation:** agent workflows (**MCP**, **LangChain**, **n8n**) and RAG search to automate repetitive work.
+- 📚 **Currently learning** (self-study & Coursera): cybersecurity, including security best practices for VPS servers and websites; load balancing; Kubernetes; and AI.
 
 ---
 
 ### 💼 Professional Experience
 
-- **Full Stack Developer** — **Betopia Group** `(Oct 2025 – Present)`
-  - Leading backend architecture and microservice modularization using NestJS, Prisma, and PostgreSQL.
-  - Designing fault-tolerant database schemas, high-throughput REST APIs, and automated deployment flows across AWS (EC2) and DigitalOcean.
-- **Next.js Developer** — **NEXSTACK** `(Sep 2024 – Sep 2025)`
-  - Built SEO-optimized web applications with the Next.js App Router and TypeScript.
-  - Worked on state hydration, caching strategies and client-side architecture.
-- **Junior Web Developer** — **Lyricz Software** `(Aug 2023 – Aug 2024)`
-  - Built full-stack features, designed core relational schemas, and delivered responsive design systems across all device viewports.
+- **Senior Full Stack Developer & Software Architect** — **LINKWARE** `(Apr 2026 – Present · Dhaka, on-site)`
+  - Design the software architecture of new products and features: service boundaries, data models, APIs and infrastructure layout.
+  - Build modular, high-performance backend services and REST APIs with NestJS, Prisma, PostgreSQL and Redis.
+  - Run production infrastructure on AWS (EC2, RDS, VPC, SES), DigitalOcean and other Linux VPS servers, including security management.
+  - Containerise services with Docker behind Nginx and Caddy, shipped through CI/CD on GitHub Actions and GitHub Container Registry.
+- **Junior Software Engineer** — **Nexstack** `(Sep 2024 – Oct 2025 · Singapore, remote)`
+  - Developed scalable, SEO-friendly web applications with Next.js (App Router), React and TypeScript.
+  - Improved performance with caching, state hydration and a clean client-side architecture using Zustand.
+  - Integrated REST APIs and Strapi headless CMS backends, and built AI and automation features with LangChain and n8n.
+- **Junior Web Developer** — **Lyricz Softwares** `(Aug 2023 – Aug 2024 · Kushtia, on-site)`
+  - Built REST APIs with Django and Django REST Framework, backed by PostgreSQL, including e-commerce features.
+  - Built responsive frontends with Vue.js, Nuxt.js, Next.js and Tailwind CSS.
 
 ---
 
@@ -71,7 +79,7 @@ My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (
 | **Backend & Microservices** | `NestJS` `Node.js` `Express.js` `FastAPI` `Django` `GraphQL` `REST APIs` `Prisma ORM` |
 | **Frontend & Web Platforms** | `Next.js (App Router)` `React.js` `Vue.js` `TypeScript` `Tailwind CSS` `ShadCN UI` `Zustand` |
 | **Cross-Platform (Desktop & Mobile)** | `Tauri (Rust + Web Desktop)` `React Native` `Flutter` |
-| **DevOps, Infra & Cloud** | `Linux` `Nginx (Reverse Proxy & Load Balancing)` `Docker` `Kubernetes (K8s)` `AWS (EC2)` `DigitalOcean` `GitHub Actions (CI/CD)` |
+| **DevOps, Infra & Cloud** | `Linux` `Nginx` `Caddy` `Docker` `GitHub Actions (CI/CD)` `GitHub Container Registry` `AWS (EC2, RDS, VPC, SES)` `DigitalOcean` |
 | **Databases & Distributed Storage** | `PostgreSQL` `pgvector` `TimescaleDB` `MongoDB` `MySQL` `Redis` `MinIO` |
 | **CMS & Plugin Engineering** | `WordPress (Custom Plugins & Themes)` `Gutenberg Blocks (block.json)` `PHP` `Headless CMS` |
 | **AI, RAG & Automation** | `LangChain` `Semantic RAG` `Vector Databases` `n8n` `Autonomous AI Agents` `Model Context Protocol (MCP)` `Ollama` |
@@ -92,7 +100,6 @@ My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
   <img src="https://img.shields.io/badge/Stripe-626CD9?style=flat-square&logo=stripe&logoColor=white" />
@@ -109,7 +116,7 @@ My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (
 1. **Right tool for the job:**  
    **Tauri** when a desktop app must stay light, **React Native / Flutter** for native mobile, and custom **WordPress plugins** and Gutenberg blocks when a CMS needs its own logic.
 2. **High availability:**  
-   No single points of failure: **load balancing** and reverse proxying with **Nginx**, container scaling with **Docker & Kubernetes**, database connection pooling, and caching with Redis.
+   Reverse proxying with **Nginx** or **Caddy**, containerised services with **Docker**, health checks, database connection pooling, and caching with **Redis**.
 3. **Clear boundaries:**  
    Business logic, presentation and infrastructure stay separate, so the code stays testable and easy to change over the product's life.
 4. **Automation:**  
@@ -119,9 +126,12 @@ My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (
 
 ### 🎓 Education & Achievements
 
-- 🏛️ **Diploma in Computer Technology** – Kushtia Polytechnic Institute *(Graduated 2025 | CGPA: 3.48)*
+- 🎓 **B.Sc. in Computer Science & Engineering** – Sonargaon University *(2026 – Present)*
+- 🏛️ **Diploma in Engineering, Computer Technology** – Kushtia Polytechnic Institute *(Jan 2020 – Aug 2025 | CGPA: 3.48 / 4.00)*
+- 🌏 **International Study Program** – Yangzhou Polytechnic College, China *(Sep 2025 – Mar 2026: Chinese language & culture, Mechatronics, Machine Learning)*
 - 🤖 **Institute Level Skills Competition (2023)** – Led the design & implementation of an autonomous voice-controlled robotics project.
-- 💡 **Complete Web Development (AI-First Approach)** – Programming Hero
+- 💡 **Complete Web Development Course** – Programming Hero *(Jan 2023)*
+- 🗣️ **English Proficiency Certificate** – Duolingo English Test *(Apr 2025)*
 
 ---
 
