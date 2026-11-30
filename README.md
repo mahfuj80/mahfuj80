@@ -45,11 +45,11 @@ I'm a **Senior Full Stack Developer & Software Architect** based in Dhaka, curre
 My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (**React Native / Flutter**), **Linux** servers, and custom **WordPress plugins** and Gutenberg blocks, from problem analysis to production deployment.
 
 - 🔭 **Focus:** Distributed microservices, enterprise backends (**NestJS**, **Node.js**, **Django**), modern client platforms (**Next.js**, **Tauri**, **React Native**), and cloud infrastructure on AWS and Linux servers.
-- ⚙️ **Infrastructure & DevOps:** reverse proxies (**Nginx**, **Caddy**), containers (**Docker**), CI/CD with **GitHub Actions** and **GitHub Container Registry**, cloud on **AWS** (EC2, RDS, VPC, SES) and **DigitalOcean**, Linux VPS servers and security management.
+- ⚙️ **Infrastructure & DevOps:** reverse proxies (**Nginx**, **Caddy**), containers (**Docker**, **Kubernetes**), CI/CD with **GitHub Actions** and **GitHub Container Registry**, cloud on **AWS** (EC2, RDS, VPC, SES) and **DigitalOcean**, Linux VPS servers and security management.
 - 💡 **How I build:** automated, maintainable, cost-efficient systems, with code structured so the next team can extend it.
 - 💳 **Payments & Billing:** production billing with **Stripe**, **NOWPayments**, **Plisio** and **SSLCommerz**, including crypto payments (BTC, ETH, USDT, SOL).
 - 🤖 **AI & Automation:** agent workflows (**MCP**, **LangChain**, **n8n**) and RAG search to automate repetitive work.
-- 📚 **Currently learning** (self-study & Coursera): cybersecurity, including security best practices for VPS servers and websites; load balancing; Kubernetes; and AI.
+- 📚 **Currently learning** (self-study & Coursera): cybersecurity, including security best practices for VPS servers and websites; load balancing; going deeper with Kubernetes; and AI.
 
 ---
 
@@ -79,7 +79,7 @@ My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (
 | **Backend & Microservices** | `NestJS` `Node.js` `Express.js` `FastAPI` `Django` `GraphQL` `REST APIs` `Prisma ORM` |
 | **Frontend & Web Platforms** | `Next.js (App Router)` `React.js` `Vue.js` `TypeScript` `Tailwind CSS` `ShadCN UI` `Zustand` |
 | **Cross-Platform (Desktop & Mobile)** | `Tauri (Rust + Web Desktop)` `React Native` `Flutter` |
-| **DevOps, Infra & Cloud** | `Linux` `Nginx` `Caddy` `Docker` `GitHub Actions (CI/CD)` `GitHub Container Registry` `AWS (EC2, RDS, VPC, SES)` `DigitalOcean` |
+| **DevOps, Infra & Cloud** | `Linux` `Nginx` `Caddy` `Docker` `Kubernetes` `GitHub Actions (CI/CD)` `GitHub Container Registry` `AWS (EC2, RDS, VPC, SES)` `DigitalOcean` |
 | **Databases & Distributed Storage** | `PostgreSQL` `pgvector` `TimescaleDB` `MongoDB` `MySQL` `Redis` `MinIO` |
 | **CMS & Plugin Engineering** | `WordPress (Custom Plugins & Themes)` `Gutenberg Blocks (block.json)` `PHP` `Headless CMS` |
 | **AI, RAG & Automation** | `LangChain` `Semantic RAG` `Vector Databases` `n8n` `Autonomous AI Agents` `Model Context Protocol (MCP)` `Ollama` |
@@ -100,6 +100,7 @@ My work spans distributed microservices, desktop apps (**Tauri**), mobile apps (
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
   <img src="https://img.shields.io/badge/Stripe-626CD9?style=flat-square&logo=stripe&logoColor=white" />
